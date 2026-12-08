@@ -70,6 +70,7 @@
         <li>Enquiries you send a studio: the service, the details you type, such as your clay, glaze, number of pieces and when you need it, and your message. Your account email goes with it, so the studio can reply.</li>
         <li>Organisations you make or run: the name, the rules and the public or private setting shared with every club, which clubs are in it, and who owns it.</li>
         <li>Club posts, discussion posts with up to 4 photos, and replies.</li>
+        <li>Forum posts with up to 4 photos and a link to one of your pages, forum replies, and the reply you mark as the Answer.</li>
         <li>Comments you write on shared pages. On your own pages, whether comments are on, any comment you hide, and any poll you add: its question and options.</li>
         <li>Your vote in a poll.</li>
         <li>Events you make, and the dates you say you are going to.</li>
@@ -144,10 +145,23 @@
       </ul>
       <p>Price, payment and delivery are between you. Ergane takes no payment.</p>
     </section>
+    <section id="forum">
+      <h2>Forum</h2>
+      <p>The forum, on the Feed tab, is a place for anyone signed in to ask questions and show their work. A post goes only when you tap Post, and a reply when you tap Reply.</p>
+      <ul>
+        <li>A post holds its section, a title, your words and up to 4 photos, each a new copy made on your phone with no location or camera details. You can link one of your own pages shared with everyone.</li>
+        <li>A post or reply shows, with your handle, to everyone signed in, unless one of you has blocked the other. That is far more people than a club.</li>
+        <li>If you asked a question, you can mark one reply as the Answer, and hide any reply on your post. Its writer is told when you mark theirs, never when you hide it.</li>
+        <li>If three people report a post or reply, it is hidden until a moderator looks at it.</li>
+        <li>In App suggestions, in Settings, your upvote is kept with your account. Everyone sees only how many upvoted, never who. You can take it back.</li>
+        <li>When we mark a suggestion Planned, Built or Not planned, everyone who posted or upvoted it is told.</li>
+        <li>Nobody can edit a post or reply. You can delete your own at any time.</li>
+      </ul>
+    </section>
     <section id="checks">
       <h2>How we check</h2>
       <p>A word list on our server checks handles, display names, bios, club names and page titles. If one holds a word we do not allow, we refuse it and tell you why. We do not record what was refused.</p>
-      <p>If the words on a page, post, reply, comment, poll, event, library item, shared glaze or piece hold a slur, it waits for a moderator. Nobody else sees it until a moderator has looked. You see &quot;Waiting for review&quot;.</p>
+      <p>If the words on a page, post, forum post, reply, comment, poll, event, library item, shared glaze or piece hold a slur, it waits for a moderator. Nobody else sees it until a moderator has looked. You see &quot;Waiting for review&quot;.</p>
       <p>No outside moderation service checks what you share. Pages, photos and posts reach the people you chose straight away.</p>
       <p>We check that a studio is real before it shows as one. If its email address is at its website's address, we email a code there, and the right code confirms it. Otherwise a moderator looks at its website, Maps link, phone number or email address, and confirms or declines it. Its owners and admins are told, and can appeal a decline once.</p>
       <p>If you run a studio and someone else made a page for it, you can claim it: Report, then I run this studio. We email a code to an address you give at the studio. With the right code, your claim and its details go to a moderator. The moderator sees only the part after the @, such as yourstudio.co.uk. The moderator can hand the club to you, give it a new name as a community, or hide it. Its owners and admins are told what we did and why, but not who claimed it, and can appeal once. You see the outcome in My reports.</p>
@@ -196,6 +210,7 @@
         <li>A studio's services, prices and terms belong to the studio: until its owners or admins remove them, it becomes a community, or it is deleted.</li>
         <li>Enquiries: 6 months after you send them, or until you delete your account. The copy in the studio's email stays as long as the studio keeps it.</li>
         <li>Commission requests and their messages: 6 months after the last message, or until either of you deletes your account.</li>
+        <li>Forum posts, their photos, replies and upvotes: until you delete them, or delete your account.</li>
         <li>A studio claim's email address: until a moderator decides on the claim, or for a day if the code is never entered. Then only the part after the @ stays, with the claim.</li>
         <li>Sign-in and studio code emails, and enquiry copies: Brevo keeps a record of each one for 1 month.</li>
         <li>Server logs: Supabase keeps technical logs, such as the internet address your phone connected from, for 1 day.</li>
@@ -267,8 +282,9 @@
         <li>Club posts: news from a club you are in, and new posts in its discussion. News from a club you follow shows in the app's Notifications list, and comes as a push only if you tap Turn on club alerts on the club.</li>
         <li>Group posts: new posts in the discussion of a group you are in.</li>
         <li>Replies: when someone replies to your post, or to a post you replied to.</li>
+        <li>Forum replies: when someone replies to your forum post, when the asker marks your reply as the Answer, and when a suggestion you posted or upvoted changes status.</li>
       </ul>
-      <p>The app asks first, once, and your phone asks for permission only if you tap Turn on. Settings has Requests, Events, Club posts and Group posts switches. Punch card and class notices follow the Events switch, and replies follow the switch of their club or group. You can turn all notifications off in your phone's Settings.</p>
+      <p>The app asks first, once, and your phone asks for permission only if you tap Turn on. Settings has Requests, Events, Club posts, Group posts and Forum replies switches. Punch card and class notices follow the Events switch, and replies follow the switch of their club or group. You can turn all notifications off in your phone's Settings.</p>
       <p>Every notice also shows in the Notifications list on the Feed tab, even with its switch off, for 30 days. Our server keeps which ones you have read. Mute posts on a club or group stops its news and post notices, and our server keeps that choice. Notices from our moderators show there too, and never come as notifications.</p>
       <p>When you allow notifications, the app gets an address for your phone from Expo and sends it to our server with your account. To send a notification, our server sends its words and that address to Expo, which passes them to Apple or Google to show on your phone.</p>
       <p>Notifications name people, clubs, groups and events, such as &quot;@ana asked to join Hackney Clay Club.&quot; They can show on your lock screen. Your phone's Settings can hide what they say there.</p>
