@@ -20,7 +20,7 @@
       <h2>The short version</h2>
       <p>Ergane is a pottery journal. Your journal stays on your phone.</p>
       <p>An account is optional. If you make one, the app sends our server your email address, your profile, only what you choose to share, when you tap to share it, and, if you turn on notifications, an address for your phone. Your journal never syncs to our server.</p>
-      <p>The app has no analytics, no tracking and no adverts.</p>
+      <p>The app has no analytics, no tracking and no adverts. On Android, Google's cut-out tool tells Google how it runs, never what is in your photos. See Camera and photo library.</p>
       <p>When it opens, the app asks Expo for a new update and our server for the latest version number. These checks send nothing about you or your journal.</p>
       <p>If the app closes unexpectedly, it asks before it sends us a crash report. A report never holds your journal, your photos or your account.</p>
       <p>This policy covers Ergane on the App Store and on TestFlight.</p>
@@ -194,6 +194,7 @@
       <p>Expo, a US company, delivers app updates, signed in or not. For each check it receives your IP address, your phone's type, the app's version and a random number the app makes for this phone. It never receives your journal or your account.</p>
       <p>Expo also delivers notifications if you turn them on. It handles an address for your phone and the words of each notification, and passes them to Apple or Google.</p>
       <p>Sentry, a US company, receives crash reports, only if you say Send, in its data centre in Frankfurt, Germany. It handles what went wrong and your phone's type, never your journal or your account.</p>
+      <p>If we find child sexual abuse content on Ergane, UK law says we must report it to the National Crime Agency. We send the content, and the account details we hold about the person who shared it.</p>
       <p>These providers work for us under their data processing terms, which cover data that leaves the UK. We do not sell your data or share it for marketing.</p>
     </section>
     <section id="keeping">
@@ -223,6 +224,7 @@
         <li>A club you follow, or asked to follow, and its push choice: until you stop following, the club declines or removes you, or you delete your account.</li>
         <li>An upload that never finishes: deleted after 24 hours.</li>
         <li>Reports, appeals and moderation records: 6 months after a moderator decides. We keep them longer while the action still stands, such as a page still hidden or an account still suspended.</li>
+        <li>Child safety reports: if someone reports something for child safety, we keep what was reported, and the account details and recent activity of the person who shared it, even if they delete it or their account. If we find no problem, we stop keeping it. If we report it to the National Crime Agency, we keep it for 1 year after the report, and the report's number for 5 years. The law requires this.</li>
         <li>A studio's phone number and email address: until an owner changes them, the club becomes a community, or it is archived. A studio's code: until it is used, or replaced by a new one. Each lasts 15 minutes.</li>
         <li>A studio's services, prices and terms belong to the studio: until its owners or admins remove them, it becomes a community, or it is deleted.</li>
         <li>Enquiries: 6 months after you send them, or until you delete your account. The copy in the studio's email stays as long as the studio keeps it.</li>
@@ -233,7 +235,7 @@
         <li>Server logs: Supabase keeps technical logs, such as the internet address your phone connected from, for 1 day.</li>
         <li>Crash reports: Sentry keeps each one for 30 days. A report waiting on your phone for your answer goes when you tap Send or Don't send.</li>
       </ul>
-      <p>Our server keeps no backups. What you delete goes from our server at once.</p>
+      <p>Our server keeps no backups. What you delete goes from our server at once, apart from what a child safety report keeps, above.</p>
     </section>
     <section id="deleting">
       <h2>Deleting your data</h2>
@@ -249,6 +251,7 @@
         <li>A club where you were the only owner passes to its admin who joined first, then its member who joined first. With neither, it is archived.</li>
         <li>An organisation where you were the only owner passes to the owner of one of its clubs who joined that club first. With nobody, it ends, and its clubs keep their settings.</li>
         <li>Reports you made stay, without your name, so a moderator can still act on them.</li>
+        <li>If something you shared was reported for child safety, we keep it and your account details. See How long we keep it.</li>
         <li>Reports about you, and our records of what we did, stay for 6 months after a moderator decides, or longer while the action still stands.</li>
         <li>Your journal stays on your phone.</li>
       </ul>
@@ -264,19 +267,20 @@
     <section id="not">
       <h2>What the app does not do</h2>
       <ul>
-        <li>No analytics. The app does not report how you use it. Crash reports go only if you say Send. See Crash reports.</li>
+        <li>No analytics. The app does not report how you use it. On Android, Google's cut-out tool sends Google figures about how it runs. See Camera and photo library. Crash reports go only if you say Send. See Crash reports.</li>
         <li>No tracking and no advertising. The app has no advertising identifiers.</li>
         <li>No syncing. Your journal never goes to our server. Keep an export as your backup.</li>
         <li>No location tracking. The app asks for your location only for Near me on the Club map, and it never leaves your phone. See Club map.</li>
-        <li>Nothing about you without an account. Signed out, the app only checks for a new version and, if you said Send, sends crash reports. See App updates and Crash reports. A tap on Search Pinterest opens Pinterest, which sees only the search words. See Inspiration.</li>
+        <li>Nothing about you without an account. Signed out, the app only checks for a new version and, if you said Send, sends crash reports. On Android, the cut-out tool's figures go too. See App updates and Crash reports. A tap on Search Pinterest opens Pinterest, which sees only the search words. See Inspiration.</li>
       </ul>
-      <p>On Android, the store may list standard permissions, such as network access, that the tools used to build the app declare. Ergane uses network access only for your account, what you share, app updates and crash reports.</p>
+      <p>On Android, the store may list standard permissions, such as network access, that the tools used to build the app declare. Ergane uses network access only for your account, what you share, app updates, crash reports and Google's cut-out tool.</p>
     </section>
     <section id="camera">
       <h2>Camera and photo library</h2>
       <p>Your phone asks for permission the first time the app needs the camera. The app uses the camera only when you tap to take a photo of a build, a glaze test tile, a profile, a club or a post, when a club's owner or admin taps Scan to read a membership card or a person's own code, or when you tap Scan on the Clubs tab to read a studio's sign-in code. A scan reads only the QR code, on the phone. No picture is kept or sent.</p>
       <p>When you choose a photo from your library, the app receives only the photos you pick.</p>
       <p>The app makes its own smaller copy of each photo and keeps it in its own storage. It reads the date the photo was taken. The app's copy does not keep the location or camera details from the original.</p>
+      <p>On Android, a tool from Google, a US company, cuts pots out of your photos for the shelf and the journey. It works on your phone, and your photos never go to Google. The tool does send Google figures about how it runs: your phone's make, model and system version, Ergane's version, the size of the picture, how long it took and any errors. They can include a random number for this copy of the app, which does not say who you are. Google uses them to check and improve its tools. We never see them. On iPhone, nothing is sent.</p>
       <p>The app does not use the microphone.</p>
       <p>You can switch off camera or photo access at any time in your phone's Settings. The rest of the app still works.</p>
     </section>
