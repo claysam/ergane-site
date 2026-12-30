@@ -8,6 +8,7 @@ Plain files only: no build step, no cookies and nothing loaded from another site
 | --- | --- |
 | `index.html` | The home page |
 | `privacy/index.html` | The privacy policy, at `/privacy`. Made by a script. Do not edit it by hand. |
+| `child-safety/index.html` | The child safety standards Google Play asks for, at `/child-safety`. Written by hand. |
 | `404.html` | Shown for a page that does not exist. It also draws the club join page. |
 | `assets/join.js`, `assets/join-config.js` | The club join page, at `/join/<handle>`. See below. |
 | `styles.css` | Colours and layout, in the owl's palette |
